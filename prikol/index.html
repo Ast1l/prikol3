@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>30 Boxes Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="language-panel">
+        <button onclick="setLanguage('ru')">RU</button>
+        <button onclick="setLanguage('en')">EN</button>
+        <button onclick="setLanguage('de')">DE</button>
+    </div>
+
+    <div class="container" id="box-grid">
+        </div>
+
+    <div id="full-view" class="full-screen-view" onclick="closeBox()">
+        <div class="overlay-content" onclick="event.stopPropagation()">
+            <span class="close-icon" onclick="closeBox()">&times;</span>
+            <div id="inner-data"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
